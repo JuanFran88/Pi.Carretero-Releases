@@ -1,10 +1,10 @@
 {
   "product": "Pi.Carretero",
   "component": "backend",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "channel": "stable",
   "minimum_app_version": "1.1.0",
-  "release_notes": "Novedades:\n• Gestión de reservas DHCP del Vodafone RHG3006.\n• Consulta de las redes principal e invitados.\n• Alta, edición y eliminación de reservas.\n• Verificación de los cambios realizados.\n• Recuperación de conexión después del guardado LAN.",
-  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.6.0/pi-carretero-backend-1.6.0.tar.gz",
-  "sha256": "1f4b7870f4fd86490bb0020dad7ca67bfaae1d06fa42f449b21336c4866704a4"
+  "release_notes": "Correcciones:\n• Incorporado el nombre real del dispositivo DHCP desde la lista LAN Vodafone.\n• Conservado el nombre original de la reserva DHCP.\n• Sin cambios en las operaciones de escritura DHCP.",
+  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.6.1/pi-carretero-backend-1.6.1.tar.gz",
+  "sha256": "298d4a827d06fd0f4e9d10ed4620c4c3913627c9ce7d776050ae142835af0b3a"
 }
