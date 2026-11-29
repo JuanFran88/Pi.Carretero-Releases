@@ -4,7 +4,7 @@
   "version": "1.5.2",
   "channel": "stable",
   "minimum_app_version": "1.1.0",
-  "release_notes": "Corregida la sincronizacion de alertas APT. Actualizacion de paquetes pendientes sin duplicar alertas, conservando el historial SQLite y evitando notificaciones push repetidas.",
+  "release_notes": "Mejoras:\n• Corregida la información de las alertas de actualizaciones del sistema.\n• Las alertas reflejan los paquetes pendientes cuando cambia su cantidad o contenido.\n• Evitada la duplicación de alertas y notificaciones innecesarias.",
   "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.5.2/pi-carretero-backend-1.5.2.tar.gz",
   "sha256": "6a1aa79498836c64c377fb9bb87781051b6bbbaf7caa49fb74a13ab640f3fc6e"
 }
