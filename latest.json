@@ -1,10 +1,10 @@
 {
   "product": "Pi.Carretero",
   "component": "backend",
-  "version": "1.6.3",
+  "version": "1.6.4",
   "channel": "stable",
   "minimum_app_version": "1.1.0",
-  "release_notes": "Autenticación dinámica Movistar/O2 y verificación del panel MitraStar antes de enviar credenciales.",
-  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.6.3/pi-carretero-backend-1.6.3.tar.gz",
-  "sha256": "5f916c631365fcf7c27969025c06ac7a7fe68923ba493793da032a00f522215f"
+  "release_notes": "Lectura inicial de Información Movistar/O2: Sistema, fibra, LAN y Wi-Fi.",
+  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.6.4/pi-carretero-backend-1.6.4.tar.gz",
+  "sha256": "96335fcc0c36de44b0d82e9a7d696e1597e4982a63dbc54b69dc75de472f805c"
 }
