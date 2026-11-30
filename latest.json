@@ -4,7 +4,7 @@
   "version": "1.6.6",
   "channel": "stable",
   "minimum_app_version": "1.1.0",
-  "release_notes": "Corrección de lectura del estado DHCP MitraStar.",
+  "release_notes": "Corrección de la lectura del estado DHCP MitraStar.\n• Reconocimiento del servidor DHCP activado\n• Reconocimiento del servidor DHCP desactivado\n• Compatibilidad con la estructura JavaScript del firmware\n• Conservación de la información LAN existente\n• Validación de estados desconocidos",
   "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.6.6/pi-carretero-backend-1.6.6.tar.gz",
   "sha256": "44360323279ecf511168c32e27dc90a9fcbecfe61f10ca69bb5446c21349d1a0"
 }
