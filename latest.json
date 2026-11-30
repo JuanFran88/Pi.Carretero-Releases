@@ -1,10 +1,10 @@
 {
   "product": "Pi.Carretero",
   "component": "backend",
-  "version": "1.6.1",
+  "version": "1.6.2",
   "channel": "stable",
   "minimum_app_version": "1.1.0",
-  "release_notes": "Correcciones:\n• Incorporado el nombre real del dispositivo DHCP desde la lista LAN Vodafone.\n• Conservado el nombre original de la reserva DHCP.\n• Sin cambios en las operaciones de escritura DHCP.",
-  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.6.1/pi-carretero-backend-1.6.1.tar.gz",
-  "sha256": "298d4a827d06fd0f4e9d10ed4620c4c3913627c9ce7d776050ae142835af0b3a"
+  "release_notes": "Arquitectura multimarca: detección preliminar MitraStar Movistar/O2, autenticación HTTP y gestión independiente de sesiones.",
+  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.6.2/pi-carretero-backend-1.6.2.tar.gz",
+  "sha256": "e333183355166ab71c1c994b85091c1f94cd56225f0fd98255babbe5ac9db48b"
 }
