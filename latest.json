@@ -1,10 +1,10 @@
 {
   "product": "Pi.Carretero",
   "component": "backend",
-  "version": "1.6.7",
+  "version": "1.6.8",
   "channel": "stable",
   "minimum_app_version": "1.1.0",
-  "release_notes": "Mejoras:\n\n• Incorporada la gestión de puertos NAT para routers Movistar/O2 MitraStar.\n• Ahora es posible crear y editar reglas de redirección de puertos.\n• Añadidas las opciones para activar, desactivar y eliminar reglas NAT.\n• Mejorada la consulta de las reglas y su estado desde Pi.Carretero.\n• Se mantiene la compatibilidad con routers Vodafone.",
-  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.6.7/pi-carretero-backend-1.6.7.tar.gz",
-  "sha256": "89f067969b725b3ef395ec3f6dd45e56343c6c30d71b9d4a10aad2e814dd5ade"
+  "release_notes": "Mejoras:\n\n• Información ampliada de Sistema, WAN, LAN, Ethernet y Wi-Fi MitraStar.\n• Nuevos datos de sistema y controladores Wi-Fi Vodafone.\n• Conservada la gestión NAT multimarca.\n• Eliminado el acceso temporal a Pistones.",
+  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.6.8/pi-carretero-backend-1.6.8.tar.gz",
+  "sha256": "4c2390860e0ee4dbd5725ea958feec1298d3e8992175732beffca80546888ef1"
 }
