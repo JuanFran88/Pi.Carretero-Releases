@@ -1,10 +1,10 @@
 {
   "product": "Pi.Carretero",
   "component": "backend",
-  "version": "1.6.6",
+  "version": "1.6.7",
   "channel": "stable",
   "minimum_app_version": "1.1.0",
-  "release_notes": "Corrección de la lectura del estado DHCP MitraStar.\n• Reconocimiento del servidor DHCP activado\n• Reconocimiento del servidor DHCP desactivado\n• Compatibilidad con la estructura JavaScript del firmware\n• Conservación de la información LAN existente\n• Validación de estados desconocidos",
-  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.6.6/pi-carretero-backend-1.6.6.tar.gz",
-  "sha256": "44360323279ecf511168c32e27dc90a9fcbecfe61f10ca69bb5446c21349d1a0"
+  "release_notes": "Gestión NAT MitraStar Movistar/O2: lectura, creación, edición, activación, desactivación y eliminación. Operaciones verificadas contra el CPE real desde iOS. Compatibilidad Vodafone conservada.",
+  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.6.7/pi-carretero-backend-1.6.7.tar.gz",
+  "sha256": "89f067969b725b3ef395ec3f6dd45e56343c6c30d71b9d4a10aad2e814dd5ade"
 }
