@@ -1,10 +1,10 @@
 {
   "product": "Pi.Carretero",
   "component": "backend",
-  "version": "1.6.8",
+  "version": "1.6.9",
   "channel": "stable",
   "minimum_app_version": "1.1.0",
-  "release_notes": "Mejoras:\n\n• Información ampliada de Sistema, WAN, LAN, Ethernet y Wi-Fi MitraStar.\n• Nuevos datos de sistema y controladores Wi-Fi Vodafone.\n• Conservada la gestión NAT multimarca.\n• Eliminado el acceso temporal a Pistones.",
-  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.6.8/pi-carretero-backend-1.6.8.tar.gz",
-  "sha256": "4c2390860e0ee4dbd5725ea958feec1298d3e8992175732beffca80546888ef1"
+  "release_notes": "Mejoras:\n\n• Configuración Wi-Fi MitraStar Movistar/O2.\n• Gestión de redes principales y adicionales.\n• Filtrado MAC en 2,4 GHz y 5 GHz.\n• Alta, edición y eliminación de MAC.\n• Modos independientes por SSID.\n• Listas MAC agregadas por banda.\n• Verificación de operaciones contra el CPE.\n• Sin el túnel temporal de desarrollo.",
+  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.6.9/pi-carretero-backend-1.6.9.tar.gz",
+  "sha256": "0fe9ef391b3c6a0df846353e69514cbe9da724a2c375c5e5b0cd352eec2fb495"
 }
