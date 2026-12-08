@@ -1,10 +1,10 @@
 {
   "product": "Pi.Carretero",
   "component": "backend",
-  "version": "1.7.1",
+  "version": "1.8.0",
   "channel": "stable",
   "minimum_app_version": "1.1.0",
-  "release_notes": "Mejoras:\n\n• Corrección de permisos durante la creación del entorno virtual Python.\n• Compatibilidad del instalador con Certbot 4.0.\n• Recuperación de instalaciones interrumpidas.\n• Conservación del estado original de las dependencias.\n• Protección y gestión del registro provisional de instalación.\n• Instalación validada en Debian 13 x86_64.",
-  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.7.1/pi-carretero-backend-1.7.1.tar.gz",
-  "sha256": "9d771ce05004483127f47978c71e8b80275ece85657a14cd3167d831238e5adb"
+  "release_notes": "Mejoras:\n\n• Compatibilidad ampliada con servidores Linux ARM64 y x86_64.\n• Detección ampliada del hardware y sensores de temperatura.\n• Monitorización de batería, alimentación, autonomía e historial.\n• Integración del router Vodafone DOCSIS Technicolor CGA6444VFES.\n• Información de la conexión HFC y canales DOCSIS.\n• Gestión NAT, DHCP, Wi-Fi, filtrado MAC y operaciones del router.\n• Separación y unificación de SSID en routers Vodafone compatibles.\n• Gestión de Band Steering según las capacidades del CPE.\n• Adaptación de los controles Wi-Fi al estado de Super WiFi.\n• Conservación de la integración Movistar/O2 MitraStar.",
+  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.8.0/pi-carretero-backend-1.8.0.tar.gz",
+  "sha256": "45ab8766dd75087a601f2b8a0aa60c8f2dbf574017dc4d2547fb9c7070596e26"
 }
