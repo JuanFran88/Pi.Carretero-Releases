@@ -4,7 +4,7 @@
   "version": "1.7.1",
   "channel": "stable",
   "minimum_app_version": "1.1.0",
-  "release_notes": "Correccion de permisos del entorno virtual Python, compatibilidad con Certbot 4.0, recuperacion de instalaciones interrumpidas y conservacion del estado original de las dependencias. Instalador validado en Debian 13 x86_64.",
+  "release_notes": "Mejoras:\n\n• Corrección de permisos durante la creación del entorno virtual Python.\n• Compatibilidad del instalador con Certbot 4.0.\n• Recuperación de instalaciones interrumpidas.\n• Conservación del estado original de las dependencias.\n• Protección y gestión del registro provisional de instalación.\n• Instalación validada en Debian 13 x86_64.",
   "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.7.1/pi-carretero-backend-1.7.1.tar.gz",
   "sha256": "9d771ce05004483127f47978c71e8b80275ece85657a14cd3167d831238e5adb"
 }
