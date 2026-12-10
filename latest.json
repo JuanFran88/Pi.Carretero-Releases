@@ -1,10 +1,10 @@
 {
   "product": "Pi.Carretero",
   "component": "backend",
-  "version": "1.8.0",
+  "version": "1.8.1",
   "channel": "stable",
   "minimum_app_version": "1.1.0",
-  "release_notes": "Mejoras:\n\n• Compatibilidad ampliada con servidores Linux ARM64 y x86_64.\n• Detección ampliada del hardware y sensores de temperatura.\n• Monitorización de batería, alimentación, autonomía e historial.\n• Integración del router Vodafone DOCSIS Technicolor CGA6444VFES.\n• Información de la conexión HFC y canales DOCSIS.\n• Gestión NAT, DHCP, Wi-Fi, filtrado MAC y operaciones del router.\n• Separación y unificación de SSID en routers Vodafone compatibles.\n• Gestión de Band Steering según las capacidades del CPE.\n• Adaptación de los controles Wi-Fi al estado de Super WiFi.\n• Conservación de la integración Movistar/O2 MitraStar.",
-  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.8.0/pi-carretero-backend-1.8.0.tar.gz",
-  "sha256": "45ab8766dd75087a601f2b8a0aa60c8f2dbf574017dc4d2547fb9c7070596e26"
+  "release_notes": "Mejoras:\n\n• Incorporación de la información del certificado HTTPS del Vodafone RHG3006.\n• Consulta del titular, emisor y número de serie.\n• Información del periodo de validez y estado de vigencia.\n• Consulta de la huella digital SHA-256.\n• Lectura del certificado directamente desde el CPE, sin modificarlo.",
+  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.8.1/pi-carretero-backend-1.8.1.tar.gz",
+  "sha256": "71dda8ebccac8db0357b5a307b4454afbd46e87e970ab813cb0f482c352633b5"
 }
