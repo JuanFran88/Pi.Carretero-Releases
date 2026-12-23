@@ -1,10 +1,36 @@
 {
-  "product": "Pi.Carretero",
-  "component": "backend",
-  "version": "1.8.1",
+  "artifacts": {
+    "linux-arm64": {
+      "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v0.1.1/pi-carretero-0.1.1-linux-arm64.tar.gz",
+      "sha256": "82ee1991e703c3ac712ca144b583af24a2b7f897a788bf6031a799824f0237f2",
+      "size": 44270512
+    },
+    "linux-x86_64": {
+      "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v0.1.1/pi-carretero-0.1.1-linux-amd64.tar.gz",
+      "sha256": "28f25dda81c51b8631fef33c58824c6211fcbf32aee5ba6168187eceebf4f2f3",
+      "size": 47087364
+    }
+  },
+  "bootstrap": {
+    "linux-arm64": {
+      "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v0.1.1/pi-carretero-bootstrap-0.1.1-linux-arm64.tar.gz",
+      "sha256": "79b4cdaa5a147b206936d0752d962840e6d7785147be5a9cb2320ce9e58fba1b",
+      "size": 11670472
+    },
+    "linux-x86_64": {
+      "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v0.1.1/pi-carretero-bootstrap-0.1.1-linux-amd64.tar.gz",
+      "sha256": "55d49876fde831dc49692e7acd1cd769bf80c5483c50db089fd0f4cf7277f555",
+      "size": 12174744
+    }
+  },
   "channel": "stable",
-  "minimum_app_version": "1.1.0",
-  "release_notes": "Mejoras:\n\n• Incorporación de la información del certificado HTTPS del Vodafone RHG3006.\n• Consulta del titular, emisor y número de serie.\n• Información del periodo de validez y estado de vigencia.\n• Consulta de la huella digital SHA-256.\n• Lectura del certificado directamente desde el CPE, sin modificarlo.",
-  "artifact_url": "https://github.com/JuanFran88/Pi.Carretero-Releases/releases/download/v1.8.1/pi-carretero-backend-1.8.1.tar.gz",
-  "sha256": "71dda8ebccac8db0357b5a307b4454afbd46e87e970ab813cb0f482c352633b5"
+  "component": "backend",
+  "expires_at": "2027-01-22T23:42:44Z",
+  "issued_at": "2026-12-23T23:42:44Z",
+  "manifest_version": 1,
+  "minimum_app_version": "0.1.0",
+  "product": "Pi.Carretero",
+  "release_notes": "Actualizaciones verificadas con firma digital y paquetes para ARM64 y AMD64. Vinculación de dispositivos mediante QR.",
+  "release_sequence": 19,
+  "version": "0.1.1"
 }
